@@ -1,0 +1,6 @@
+DAG,OOD_LogLik,Mean_Edge_Stability,Stable_Edges,Total_Edges
+G1_evidence_only,-inf,0.5766666666666667,1,3
+G2_load_only,-inf,0.44,1,3
+G3_dual_parallel,-inf,0.704,3,5
+G4_serial_load_then_evid,-inf,0.66,2,4
+G5_serial_evid_then_load,-inf,0.6225,2,4

@@ -1,0 +1,119 @@
+{
+    "primary": [
+        {
+            "feature": "critical_coverage",
+            "lrt_stat": 5.605107715457052,
+            "p_value": 0.3465580328494671,
+            "is_stable": true,
+            "stability_score": 0.3465580328494671,
+            "env_col": "env_id",
+            "mode": "gathering"
+        },
+        {
+            "feature": "time_to_first_critical",
+            "lrt_stat": 31.087980571075605,
+            "p_value": 8.999921228596975e-06,
+            "is_stable": false,
+            "stability_score": 8.999921228596975e-06,
+            "env_col": "env_id",
+            "mode": "gathering"
+        },
+        {
+            "feature": "distractor_coverage",
+            "lrt_stat": 8.33922135757166,
+            "p_value": 0.1385048735046559,
+            "is_stable": true,
+            "stability_score": 0.1385048735046559,
+            "env_col": "env_id",
+            "mode": "gathering"
+        },
+        {
+            "feature": "total_reading_time",
+            "lrt_stat": 12.210811027125601,
+            "p_value": 0.032010618295642286,
+            "is_stable": false,
+            "stability_score": 0.032010618295642286,
+            "env_col": "env_id",
+            "mode": "gathering"
+        },
+        {
+            "feature": "regression_rate",
+            "lrt_stat": 6.663100080986624,
+            "p_value": 0.246925538585968,
+            "is_stable": true,
+            "stability_score": 0.246925538585968,
+            "env_col": "env_id",
+            "mode": "gathering"
+        },
+        {
+            "feature": "mean_surprisal",
+            "lrt_stat": 18.8084005698729,
+            "p_value": 0.0020866271257553764,
+            "is_stable": false,
+            "stability_score": 0.0020866271257553764,
+            "env_col": "env_id",
+            "mode": "gathering"
+        }
+    ],
+    "time_negative_control": [
+        {
+            "feature": "critical_coverage",
+            "lrt_stat": 3.9512252112854185,
+            "p_value": 0.13867633231233562,
+            "is_stable": true,
+            "stability_score": 0.13867633231233562,
+            "env_col": "env_time",
+            "mode": "gathering"
+        },
+        {
+            "feature": "time_to_first_critical",
+            "lrt_stat": 3.2194634591505746,
+            "p_value": 0.19994124520376844,
+            "is_stable": true,
+            "stability_score": 0.19994124520376844,
+            "env_col": "env_time",
+            "mode": "gathering"
+        },
+        {
+            "feature": "distractor_coverage",
+            "lrt_stat": 2.599527699789178,
+            "p_value": 0.2725961590453864,
+            "is_stable": true,
+            "stability_score": 0.2725961590453864,
+            "env_col": "env_time",
+            "mode": "gathering"
+        },
+        {
+            "feature": "total_reading_time",
+            "lrt_stat": 3.6655781581321207,
+            "p_value": 0.15996678499725092,
+            "is_stable": true,
+            "stability_score": 0.15996678499725092,
+            "env_col": "env_time",
+            "mode": "gathering"
+        },
+        {
+            "feature": "regression_rate",
+            "lrt_stat": 9.698435360507574,
+            "p_value": 0.00783450423976636,
+            "is_stable": false,
+            "stability_score": 0.00783450423976636,
+            "env_col": "env_time",
+            "mode": "gathering"
+        },
+        {
+            "feature": "mean_surprisal",
+            "lrt_stat": 0.20835210061341058,
+            "p_value": 0.9010666503965217,
+            "is_stable": true,
+            "stability_score": 0.9010666503965217,
+            "env_col": "env_time",
+            "mode": "gathering"
+        }
+    ],
+    "config": {
+        "DISCOVERY_MODE": "gathering",
+        "TIME_BINS": 3,
+        "ALPHA": 0.05
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "accuracy_ate": {
+        "mean": 0.019028720006904885,
+        "hdi_94_low": 0.007681684791990384,
+        "hdi_94_high": 0.02947522872432251
+    },
+    "cognitive_load": {
+        "log_time_effect": {
+            "mean": -0.246,
+            "hdi_3%": -0.257,
+            "hdi_97%": -0.236
+        },
+        "regression_rate_effect": {
+            "mean": -0.001,
+            "hdi_3%": -0.002,
+            "hdi_97%": 0.0
+        }
+    },
+    "robustness": {
+        "regime_Hunting": {
+            "mean": 0.18,
+            "hdi_3%": 0.077,
+            "hdi_97%": 0.296
+        },
+        "regime_Gathering": {
+            "mean": 0.137,
+            "hdi_3%": 0.047,
+            "hdi_97%": 0.23
+        },
+        "lextale_adjusted": {
+            "mean": 0.256,
+            "hdi_3%": 0.138,
+            "hdi_97%": 0.391
+        }
+    },
+    "acc_convergence": 1.01,
+    "time_convergence": 1.0,
+    "regression_convergence": 1.01
+}

@@ -1,0 +1,49 @@
+{
+    "config": {
+        "regime": "gathering",
+        "n_bootstrap": 100,
+        "stability_threshold": 0.7,
+        "ood_split": "difficulty (Adv -> Ele)",
+        "n_train": 5831,
+        "n_test": 5831
+    },
+    "dag_scores": {
+        "G1_evidence_only": -Infinity,
+        "G2_load_only": -Infinity,
+        "G3_dual_parallel": -Infinity,
+        "G4_serial_load_then_evid": -Infinity,
+        "G5_serial_evid_then_load": -Infinity
+    },
+    "dag_stability": {
+        "G1_evidence_only": {
+            "('T_d', 'M_evid')": 0.87,
+            "('M_evid', 'Y')": 0.48,
+            "('T_d', 'Y')": 0.38
+        },
+        "G2_load_only": {
+            "('T_d', 'M_load')": 0.74,
+            "('M_load', 'Y')": 0.15,
+            "('T_d', 'Y')": 0.43
+        },
+        "G3_dual_parallel": {
+            "('T_d', 'M_evid')": 0.88,
+            "('T_d', 'M_load')": 0.75,
+            "('M_evid', 'Y')": 0.84,
+            "('M_load', 'Y')": 0.66,
+            "('T_d', 'Y')": 0.39
+        },
+        "G4_serial_load_then_evid": {
+            "('T_d', 'M_load')": 0.76,
+            "('M_load', 'M_evid')": 1.0,
+            "('M_evid', 'Y')": 0.48,
+            "('T_d', 'Y')": 0.4
+        },
+        "G5_serial_evid_then_load": {
+            "('T_d', 'M_evid')": 0.89,
+            "('M_evid', 'M_load')": 1.0,
+            "('M_load', 'Y')": 0.17,
+            "('T_d', 'Y')": 0.43
+        }
+    },
+    "best_dag": "G1_evidence_only"
+}

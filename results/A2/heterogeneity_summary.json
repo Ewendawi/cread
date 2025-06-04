@@ -1,0 +1,44 @@
+{
+    "LexTALE_score": {
+        "interaction_mean": -0.072,
+        "interaction_hdi_3%": -0.196,
+        "interaction_hdi_97%": 0.059,
+        "r_hat": 1.0,
+        "n_trials": 6484
+    },
+    "mean_surprisal": {
+        "interaction_mean": 0.058,
+        "interaction_hdi_3%": -0.017,
+        "interaction_hdi_97%": 0.131,
+        "r_hat": 1.0,
+        "n_trials": 23326
+    },
+    "mean_dependency_distance": {
+        "interaction_mean": -0.084,
+        "interaction_hdi_3%": -0.154,
+        "interaction_hdi_97%": -0.009,
+        "r_hat": 1.0,
+        "n_trials": 23326
+    },
+    "mean_word_freq": {
+        "interaction_mean": 0.033,
+        "interaction_hdi_3%": -0.039,
+        "interaction_hdi_97%": 0.103,
+        "r_hat": 1.0,
+        "n_trials": 23326
+    },
+    "age": {
+        "interaction_mean": -0.043,
+        "interaction_hdi_3%": -0.105,
+        "interaction_hdi_97%": 0.026,
+        "r_hat": 1.0,
+        "n_trials": 23326
+    },
+    "education_level": {
+        "interaction_mean": -0.04,
+        "interaction_hdi_3%": -0.114,
+        "interaction_hdi_97%": 0.034,
+        "r_hat": 1.0,
+        "n_trials": 22483
+    }
+}
